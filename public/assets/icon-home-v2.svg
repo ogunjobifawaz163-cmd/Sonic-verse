@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 52" fill="none">
+  <!-- Roof -->
+  <path d="M 28 6 L 6 26 L 13 26 L 13 46 L 43 46 L 43 26 L 50 26 L 28 6 Z" fill="#0a0a0a" stroke="#0a0a0a" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Chimney -->
+  <rect x="36" y="10" width="6" height="11" fill="#0a0a0a"/>
+  <!-- Door cutout -->
+  <rect x="24" y="33" width="8" height="13" fill="#f5efea"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 32" shape-rendering="crispEdges">
+  <!-- Pixel retro speech bubble + heart icon for Follow Us -->
+  <path fill="#0a0a0a" d="M4 2h28v2H4zM2 4h2v20H2zM32 4h2v20h-2zM4 24h8v2H4zM20 24h12v2H20zM10 26h2v4h-2zM12 28h2v2h-2zM14 26h2v2h-2zM16 24h4v2h-4z"/>
+  <path fill="#ffffff" d="M4 4h28v20H4z"/>
+  <path fill="#cbd5e1" d="M4 22h28v2H4zM30 4h2v18h-2z"/>
+  <!-- Pixel Heart inside -->
+  <path fill="#0a0a0a" d="M11 7h4v2h-4zM21 7h4v2h-4zM9 9h2v6H9zM15 9h2v2h-2zM19 9h2v2h-2zM25 9h2v6h-2zM17 11h2v2h-2zM11 15h2v2h-2zM23 15h2v2h-2zM13 17h2v2h-2zM21 17h2v2h-2zM15 19h2v2h-2zM19 19h2v2h-2zM17 21h2v2h-2z"/>
+  <path fill="#d92323" d="M11 9h4v2h2v2h2v-2h2V9h4v6h-2v2h-2v2h-2v2h-2v-2h-2v-2h-2v-2h-2V9z"/>
+  <path fill="#ffffff" d="M11 10h2v2h-2z"/>
+</svg>

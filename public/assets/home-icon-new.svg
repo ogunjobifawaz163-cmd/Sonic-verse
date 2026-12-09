@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 32" shape-rendering="crispEdges">
+  <!-- Monochrome Retro Pixel House Icon -->
+  <path fill="#0a0a0a" d="M16 2h4v2h-4zM14 4h8v2h-8zM12 6h12v2H12zM10 8h16v2H10zM8 10h20v2H8zM6 12h24v2H6zM4 14h28v2H4z"/>
+  <path fill="#27272a" d="M16 4h4v2h-4zM14 6h8v2h-8zM12 8h12v2H12zM10 10h16v2H10z"/>
+  <!-- Chimney -->
+  <path fill="#0a0a0a" d="M24 4h6v6h-6z"/>
+  <path fill="#a1a1aa" d="M26 6h2v4h-2z"/>
+  <!-- House body -->
+  <path fill="#0a0a0a" d="M6 16h24v14H6z"/>
+  <path fill="#ffffff" d="M8 16h20v12H8z"/>
+  <path fill="#d4d4d8" d="M8 26h20v2H8zM26 16h2v10h-2z"/>
+  <!-- Door & Windows -->
+  <path fill="#0a0a0a" d="M15 20h6v8h-6zM10 18h4v4h-4zM22 18h4v4h-4z"/>
+  <path fill="#e4e4e7" d="M11 19h2v2h-2zM23 19h2v2h-2z"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 68 54" fill="none">
+  <!-- Newspaper folded left spine -->
+  <path d="M 6 12 L 15 48 C 16 51, 21 51, 22 48 L 13 12 C 12 9, 7 9, 6 12 Z" fill="#a1a1aa" stroke="#0a0a0a" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Main newspaper sheet -->
+  <path d="M 12 8 L 54 8 L 62 44 C 62.5 47, 60 49, 57 49 L 19 49 C 21 48, 21.5 45, 21 42 L 12 8 Z" fill="#ffffff" stroke="#0a0a0a" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Bottom shadow crease -->
+  <path d="M 20 45 L 59 45" stroke="#d4d4d8" stroke-width="2.5"/>
+  <!-- "NEWS" bold masthead -->
+  <text x="19" y="23" font-family="monospace" font-weight="900" font-size="14" letter-spacing="0.5" fill="#0a0a0a">NEWS</text>
+  <line x1="18" y1="26" x2="53" y2="26" stroke="#0a0a0a" stroke-width="2.2"/>
+  <!-- Left thumbnail box + right text lines -->
+  <rect x="20" y="30" width="12" height="10" fill="#27272a" stroke="#0a0a0a" stroke-width="1.8"/>
+  <line x1="36" y1="31" x2="54" y2="31" stroke="#0a0a0a" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="36" y1="35.5" x2="55" y2="35.5" stroke="#0a0a0a" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="36" y1="40" x2="50" y2="40" stroke="#0a0a0a" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

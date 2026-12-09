@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 32" shape-rendering="crispEdges">
+  <!-- Monochrome Pixel Retro OS Dialog Window / Record Wall Icon -->
+  <path fill="#0a0a0a" d="M4 2h28v2H4zM2 4h2v24H2zM32 4h2v24h-2zM4 28h28v2H4z"/>
+  <!-- Window Header Bar (greyscale) -->
+  <path fill="#71717a" d="M4 4h28v5H4z"/>
+  <path fill="#0a0a0a" d="M4 9h28v2H4z"/>
+  <!-- Close button in top right -->
+  <path fill="#ffffff" d="M28 5h2v3h-2z"/>
+  <!-- Window Body -->
+  <path fill="#ffffff" d="M4 11h28v17H4z"/>
+  <path fill="#d4d4d8" d="M4 26h28v2H4zM30 11h2v15h-2z"/>
+  <path fill="#e4e4e7" d="M6 13h24v2H6z"/>
+</svg>

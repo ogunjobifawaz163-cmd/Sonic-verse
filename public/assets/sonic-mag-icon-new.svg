@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 32" shape-rendering="crispEdges">
+  <!-- Monochrome Retro Pixel Newspaper / SONIC-MAG Icon -->
+  <path fill="#0a0a0a" d="M6 2h26v2H6zM4 4h2v22H4zM32 4h2v4h4v18h-2v2H6v-2h26V4z"/>
+  <path fill="#ffffff" d="M6 4h26v22H6z"/>
+  <path fill="#d4d4d8" d="M6 24h26v2H6zM30 4h2v20h-2z"/>
+  <!-- Folded side edge -->
+  <path fill="#a1a1aa" d="M34 8h2v18h-2z"/>
+  <!-- NEWS Header Bar -->
+  <path fill="#0a0a0a" d="M8 6h20v5H8z"/>
+  <path fill="#ffffff" d="M10 7h3v3h-3zM15 7h3v3h-3zM20 7h3v3h-3zM25 7h2v3h-2z"/>
+  <!-- Photo box & columns -->
+  <path fill="#0a0a0a" d="M8 13h10v9H8z"/>
+  <path fill="#d4d4d8" d="M10 15h6v5h-6z"/>
+  <path fill="#0a0a0a" d="M20 13h8v2h-8zM20 17h8v2h-8zM20 20h6v2h-6z"/>
+</svg>

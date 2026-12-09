@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 54" fill="none">
+  <!-- Window drop shadow -->
+  <rect x="8" y="8" width="46" height="40" rx="3" fill="#0a0a0a"/>
+  <!-- Main window frame -->
+  <rect x="5" y="5" width="46" height="40" rx="3" fill="#ffffff" stroke="#0a0a0a" stroke-width="2.5"/>
+  <!-- Top grey title bar -->
+  <path d="M 6.5 8 C 6.5 6.8, 7.2 6.2, 8.2 6.2 L 47.8 6.2 C 48.8 6.2, 49.5 6.8, 49.5 8 L 49.5 14.5 L 6.5 14.5 Z" fill="#a1a1aa"/>
+  <line x1="5" y1="14.5" x2="51" y2="14.5" stroke="#0a0a0a" stroke-width="2.2"/>
+  <!-- Close X in title bar -->
+  <line x1="44" y1="8.5" x2="47.5" y2="12" stroke="#0a0a0a" stroke-width="2" stroke-linecap="round"/>
+  <line x1="47.5" y1="8.5" x2="44" y2="12" stroke="#0a0a0a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Subtle inner border shading -->
+  <rect x="9" y="18.5" width="38" height="22" fill="#f4f4f5" stroke="#d4d4d8" stroke-width="1.5"/>
+</svg>

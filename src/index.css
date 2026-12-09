@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --sv-bg-deep: #041326;
+    --sv-bg-glow: #0d3666;
+    --sv-cream: #f5efea;
+    --sv-cream-dark: #ebe2da;
+    --sv-ink: #0a0a0a;
+    --sv-red: #d92323;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--sv-bg-deep);
+    color: var(--sv-ink);
+    font-family: 'Noto Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+}
+
+.font-pixel {
+  font-family: 'VT323', monospace;
+}
+
+.font-heading-sv {
+  font-family: 'Noto Sans', 'Space Grotesk', sans-serif;
+}
+
+.pixelated {
+  image-rendering: pixelated;
+}
+
+/* Subtle paper grain on the retro cream window */
+.sv-cream-surface {
+  background-color: #f5efea;
+  background-image: radial-gradient(rgba(0, 0, 0, 0.03) 1px, transparent 0);
+  background-size: 12px 12px;
+}
+
+/* Subtle diagonal weave for the bottom dock matching the screenshot */
+.sv-dock-surface {
+  background-color: #f5efea;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(0, 0, 0, 0.018),
+    rgba(0, 0, 0, 0.018) 2px,
+    transparent 2px,
+    transparent 6px
+  );
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 6s linear infinite;
+}
+
+/* Custom retro scrollbar for inner app modals */
+.sv-scroll::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+.sv-scroll::-webkit-scrollbar-track {
+  background: #ebe2da;
+  border-left: 2px solid #0a0a0a;
+}
+
+.sv-scroll::-webkit-scrollbar-thumb {
+  background: #b8c7d9;
+  border: 2px solid #0a0a0a;
+}
+
+.sv-scroll::-webkit-scrollbar-thumb:hover {
+  background: #9bb1cc;
+}

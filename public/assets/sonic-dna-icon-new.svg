@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 34" shape-rendering="crispEdges">
+  <!-- Monochrome Pixel Double-Helix SONIC-DNA Icon -->
+  <path fill="#0a0a0a" d="M22 2h8v2h2v6h-2v4h-4v2h-4v2h-4v2h-4v4H8v4H6v2H4v-6h2v-4h4v-2h4v-2h4v-2h4v-4h2V4h-2V2z"/>
+  <path fill="#0a0a0a" d="M6 2h8v2h2v4h2v2h4v2h4v2h4v4h2v6h-2v-4h-2v-4h-4v-2h-4v-2h-4v-2H12v-2H8V6H6V2z"/>
+  <path fill="#0a0a0a" d="M4 22h8v2h4v4h2v4h-8v-2H6v-4H4v-4zM20 4h4v4h4v4h-8V8h-2V4h2z"/>
+  <!-- Monochrome silver/white nucleotide rungs -->
+  <path fill="#d4d4d8" d="M24 4h6v4h-6zM18 10h6v2h-6zM12 16h6v2h-6zM6 22h6v4H6z"/>
+  <path fill="#a1a1aa" d="M8 4h6v4H8zM12 10h6v2h-6zM18 16h6v2h-6zM24 22h6v4h-6z"/>
+  <path fill="#ffffff" d="M26 5h2v2h-2zM10 5h2v2h-2zM16 13h4v2h-4zM8 23h2v2H8zM26 23h2v2h-2z"/>
+</svg>

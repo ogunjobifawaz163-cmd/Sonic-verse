@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" fill="none">
+  <!-- Outer disc -->
+  <circle cx="28" cy="28" r="23" fill="#e4e4e7" stroke="#0a0a0a" stroke-width="2.4"/>
+  <!-- Metallic sheen wedges (monochrome white & silver-grey) -->
+  <path d="M 28 28 L 12 12 A 22 22 0 0 1 25 6 Z" fill="#ffffff"/>
+  <path d="M 28 28 L 44 44 A 22 22 0 0 1 31 50 Z" fill="#ffffff"/>
+  <path d="M 28 28 L 44 12 A 22 22 0 0 1 50 24 Z" fill="#a1a1aa"/>
+  <path d="M 28 28 L 12 44 A 22 22 0 0 1 6 32 Z" fill="#a1a1aa"/>
+  <circle cx="28" cy="28" r="23" stroke="#0a0a0a" stroke-width="2.4" fill="none"/>
+  <!-- Inner ring -->
+  <circle cx="28" cy="28" r="8" fill="#d4d4d8" stroke="#0a0a0a" stroke-width="2"/>
+  <!-- Center hole -->
+  <circle cx="28" cy="28" r="3.5" fill="#ffffff" stroke="#0a0a0a" stroke-width="1.8"/>
+</svg>
